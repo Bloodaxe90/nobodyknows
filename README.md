@@ -16,3 +16,8 @@ This is the final submission for Part 1 of the Software Engineering group projec
 This project was a success, and we were able to create a game that met all the requirements.
 Below are a few screenshots of the final game.
 </p>
+
+<img width="1140" height="845" alt="image" src="https://github.com/user-attachments/assets/4d4f355e-0866-40f6-9950-a064e05bc9ae" />
+<img width="1159" height="842" alt="image" src="https://github.com/user-attachments/assets/12b8776d-b2df-4d5e-8c66-89d5bed8fddd" />
+
+
