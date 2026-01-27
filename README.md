@@ -3,7 +3,7 @@
 <h2>Description</h2>
 
 <p>
-This is the final submission for Part 1 of the Software Engineering group project. My partner and I were tasked with coding a university-themed maze game that follows a strict set of requirements. The game was made using the LibGDX framework, with level design in Tiled.
+This is the final submission for Part 1 of the Software Engineering group project University Module. My partner and I were tasked with coding a university-themed maze game that follows a strict set of requirements. The game was made using the LibGDX framework, with level design in Tiled.
 </p>
 
 <h2>Usage</h2>
