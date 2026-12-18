@@ -1,5 +1,7 @@
 <h1 align="center">Maze Game</h1>
 
+> **Hand-coded:** This was a group project. I wrote all of my contributions myself, without AI-generated code.
+
 <h2>Description</h2>
 
 <p>
